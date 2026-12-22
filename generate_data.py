@@ -1,8 +1,7 @@
 
 
 
-
-import random
+ 
 
 # All data below is synthetic (computer-generated with a fixed seed). The brand
 # is only the setting for the exercise; no figure is a real company figure.
