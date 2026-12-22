@@ -1,7 +1,4 @@
-
-
-
- 
+import random
 
 # All data below is synthetic (computer-generated with a fixed seed). The brand
 # is only the setting for the exercise; no figure is a real company figure.
@@ -138,7 +135,6 @@ def sql_value(v):
 def write_load_sql(path="load_data.sql", batch_size=500):
     data = build_dataset()
     with open(path, "w") as f:
-        f.write("USE blinkit_ops;\n\n")
         for table in ["clusters", "dark_stores", "categories", "orders"]:
             rows = data[table]
             columns = list(rows[0].keys())
@@ -154,4 +150,3 @@ def write_load_sql(path="load_data.sql", batch_size=500):
 
 if __name__ == "__main__":
     print(write_load_sql())
-
