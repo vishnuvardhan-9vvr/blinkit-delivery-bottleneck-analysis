@@ -324,7 +324,7 @@ Python version: 3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
 ```
 
 
-Python analysis was completed using the standard Python library and the generated dataset.
+ 
 
 ### Task 1: Day-part test
 
