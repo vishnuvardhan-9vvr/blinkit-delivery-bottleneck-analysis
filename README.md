@@ -839,7 +839,7 @@ Together, these three patterns represent 13.3% of all orders but contribute 40.5
 
 ## D2 — Dashboard specification
 
-# Regional Ops Review
+### Regional Ops Review
 
 The dashboard contains exactly four sheets.
 
