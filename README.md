@@ -14,7 +14,7 @@ The analysis uses MySQL for database operations and SQL queries, and Python for 
 
 | Tool | Version |
 |---|---|
-| Python | 3.13.18 |
+| Python | 3.13.5 |
 | MySQL | 8.0.46 |
 | MySQL Workbench | Used for database management |
 
