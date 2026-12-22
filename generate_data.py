@@ -139,6 +139,7 @@ def sql_value(v):
 def write_load_sql(path="load_data.sql", batch_size=500):
     data = build_dataset()
     with open(path, "w") as f:
+        f.write("USE blinkit_ops;\n\n")
         for table in ["clusters", "dark_stores", "categories", "orders"]:
             rows = data[table]
             columns = list(rows[0].keys())
