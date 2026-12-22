@@ -465,23 +465,4 @@ SELECT COUNT(*) AS orders_after_rollback
 FROM orders;
 
 
-START TRANSACTION;
-
-SELECT COUNT(*) AS store_16_week_8_orders
-FROM orders
-WHERE store_id = 16 AND order_week = 8;
-
-DELETE FROM orders
-WHERE store_id = 16 AND order_week = 8;
-
-SELECT COUNT(*) AS orders_after_delete
-FROM orders;
-
-ROLLBACK;
-
-SELECT COUNT(*) AS orders_after_rollback
-FROM orders;
-
-
-
-
+ 
