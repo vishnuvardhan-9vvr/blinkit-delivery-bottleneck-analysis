@@ -1,3 +1,4 @@
+USE blinkit_ops;
 INSERT INTO clusters (cluster_id, cluster_name, city) VALUES
 (1, 'Andheri-Bandra West', 'Mumbai'),
 (2, 'South Mumbai', 'Mumbai'),
