@@ -797,7 +797,7 @@ The three patterns contain 659 orders, which is 13.3% of all orders. Together, t
 
 **Hypothesis:** Fresh Produce orders are slow in every cluster, not in one place only.
 
-**Test:** D1-H2 — comparison of Fresh Produce and all other categories outside Koramangala-HSR Afternoon.
+**Test:** D1-H2 query output — Fresh Produce compared with all other categories outside Koramangala-HSR Afternoon.
 
 **Numbers:**
 
